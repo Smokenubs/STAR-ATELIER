@@ -1,0 +1,105 @@
+.logo {
+    font-family: Arial;
+    font-size: 20px;
+    font-weight: bold;
+    color: none;
+    padding-left: 62px;
+}
+
+ul {
+    list-style-position: inside;
+    display: flex;
+    font-size: 17px;
+    font-family: Arial;
+    font-weight: bold;
+    color: white;
+}
+
+ul li {
+    margin: 0 5px;
+    color: white;
+    font-size: 13px;;
+}
+
+ul li a {
+    color: grey;
+}
+
+a {
+    text-underline-position: under;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: black;
+    text-decoration: underline;
+    text-underline-position: under;
+}
+
+.revolve {
+    font-family: 'playfair Display', sans-serif;
+    font-size: 35px;
+    font-weight: bold;
+    color: black;
+    padding-left: 820px;
+    text-align: justify;
+    line-height: 20px;
+}
+
+.placeholder {
+    display: flex;
+    justify-content: center;
+    margin-left: 1250px;
+    margin-top: -20px;
+    height: 25px;
+    
+}
+
+.placeholder input {
+    padding: 5px;
+    border: 1px solid grey;
+    border-radius: 13px;
+    
+    font-size: 10px;
+    padding-left: 10px;
+}
+
+.srch {
+    border: 2px;
+    color: grey;
+    background-color: transparent;
+    border-radius: 1px;
+    padding: 5px;
+    font-size: 11px;
+}
+
+.srch:hover {
+    color: black;
+    text-decoration: underline;
+    text-underline-position: under;
+}
+
+.Wares{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    font-family: Arial;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+.product-frame {
+    width: 33.3%;        
+   display: flex;
+   padding-left: 250px;
+   gap: 100px;
+}
+
+.product-frame img {
+    width: 100%;       
+    height: auto;      
+    display: block;
+}
+
